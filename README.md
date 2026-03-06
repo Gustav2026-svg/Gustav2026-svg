@@ -9,4 +9,7 @@
    3. Musculação.
 ## Principais Interesses:
 Livros, músicas e filmes.
-<center>*ad astra per aspera*</center>
+
+
+
+<div align="center">PER ASPERA AD ASTRA</div>
