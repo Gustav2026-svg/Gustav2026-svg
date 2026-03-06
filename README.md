@@ -1,16 +1,12 @@
-## Hi there 👋
+##Olá Mundo 👋
 
-<!--
-**Gustav2026-svg/Gustav2026-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Apresentação
+1. Militar da Reserva Remunerada do Exército Brasileiro;
+2. Casado;
+3. Praticante de esportes, como por exemplo:
+   1. *Hiking* e *Trekking*;
+   2. Natação;
+   3. Musculação.
+## Principais Interesses:
+Livros, músicas e filmes.
+<center>*ad astra per aspera*</center>
