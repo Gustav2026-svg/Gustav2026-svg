@@ -5,10 +5,10 @@
 
 2. Casado;
 
-3. Praticante de esportes, como por exemplo:
+3.hobbies:
    1. *Hiking* e *Trekking*;
-   2. Natação;
-   3. Musculação.
+   2. Segunda Guerra Mundial; e
+   3. História do oeste americano.
 
 ## Principais Interesses:
 Livros, músicas e filmes.
